@@ -1,5 +1,12 @@
 # Cirreum.Communications.Sms.Azure
 
+> [!WARNING]
+> **Deprecated.** Microsoft is retiring Azure Communication Services SMS on September 30, 2028,
+> and the service is closed to new customers. This package is no longer maintained; 1.1.6 is the
+> final version. Use
+> [Cirreum.Communications.Sms.Twilio](https://github.com/cirreum/Cirreum.Communications.Sms.Twilio)
+> instead. The content below is kept for applications still running on an existing resource.
+
 [![NuGet Version](https://img.shields.io/nuget/v/Cirreum.Communications.Sms.Azure.svg?style=flat-square&labelColor=1F1F1F&color=003D8F)](https://www.nuget.org/packages/Cirreum.Communications.Sms.Azure/)
 [![NuGet Downloads](https://img.shields.io/nuget/dt/Cirreum.Communications.Sms.Azure.svg?style=flat-square&labelColor=1F1F1F&color=003D8F)](https://www.nuget.org/packages/Cirreum.Communications.Sms.Azure/)
 [![GitHub Release](https://img.shields.io/github/v/release/cirreum/Cirreum.Communications.Sms.Azure?style=flat-square&labelColor=1F1F1F&color=FF3B2E)](https://github.com/cirreum/Cirreum.Communications.Sms.Azure/releases)
